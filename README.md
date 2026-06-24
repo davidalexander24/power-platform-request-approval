@@ -49,10 +49,9 @@ flowchart TD
 | View | Preview |
 |---|---|
 | Submission form | ![Submission form](docs/app-form.png) |
-| Request list with status | ![Request list](docs/app-list.png) |
 | Power Automate flow | ![Flow](docs/flow.png) |
-| Approval card | ![Approval](docs/approval.png) |
-| Decision email | ![Email](docs/email.png) |
+| Approval | ![Approval](docs/approval.png) |
+| Decision | ![Decision](docs/decision.png) |
 
 
 ## Features
